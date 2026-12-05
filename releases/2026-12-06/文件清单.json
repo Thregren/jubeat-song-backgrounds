@@ -1,0 +1,137 @@
+{
+  "revision": "f0c92a9fc85f26e0212f",
+  "entries": 3121,
+  "versions": {
+    "jubeat": 60,
+    "jubeat ripples": 53,
+    "jubeat ripples APPEND": 21,
+    "jubeat knit": 76,
+    "jubeat plus": 1339,
+    "jukebeat": 72,
+    "jubeat copious": 51,
+    "jubeat copious APPEND": 34,
+    "jubeat saucer": 260,
+    "jubeat saucer fulfill": 106,
+    "jubeat prop": 132,
+    "jubeat Qubell": 157,
+    "jubeat clan": 176,
+    "jubeat festo": 260,
+    "jubeat Ave.": 77,
+    "jubeat beyond the Ave.": 146,
+    "音乐魔方": 101
+  },
+  "status": {
+    "沿用既有背景": 2626,
+    "谱面变体·有原曲背景": 30,
+    "沿用并补证": 8,
+    "新补背景": 457
+  },
+  "mobile": {
+    "jubeat plus": {
+      "已知曲包": 1029,
+      "历史活动": 9,
+      "历史赠曲": 4,
+      "新版 App": 297
+    },
+    "jukebeat": {
+      "已知曲包": 72
+    }
+  },
+  "files": [
+    {
+      "path": "全库目录.md",
+      "sha256": "b9aa3417293ec666f68db899a565b49d7b3db53379f6c7b4e9f0a1516f3fdeef",
+      "bytes": 507593
+    },
+    {
+      "path": "按版本/01_jubeat.md",
+      "sha256": "575bb105785f958abae7600b83bdda7379f793328290c69a374c2f8f9135cd2a",
+      "bytes": 221566
+    },
+    {
+      "path": "按版本/02_jubeat_ripples.md",
+      "sha256": "5d6103302c17fdba01e131f9b0c934a26dab043e9701830ee0832dd779747b8d",
+      "bytes": 202294
+    },
+    {
+      "path": "按版本/03_jubeat_ripples_APPEND.md",
+      "sha256": "142973ee6ba5232b1f08b353e475806c187468c045c45a9cfe2dad3b81319316",
+      "bytes": 71147
+    },
+    {
+      "path": "按版本/04_jubeat_knit.md",
+      "sha256": "274d25d65fc2976389d8a4ff801e758f21aa3ffe139b77c22e660d872919a0b7",
+      "bytes": 250298
+    },
+    {
+      "path": "按版本/16_jubeat_plus_iOS.md",
+      "sha256": "e0134b6249538959710bfcd81492194a23304717573190c0025f2a29450aee71",
+      "bytes": 3313693
+    },
+    {
+      "path": "按版本/15_jukebeat_iOS.md",
+      "sha256": "b4736dbfcb65c9dbffd938e71700a6c3e734ece2df04e2e3479e8146cf3594ac",
+      "bytes": 250605
+    },
+    {
+      "path": "按版本/05_jubeat_copious.md",
+      "sha256": "b2bc6f138eb61e092f52ada43d436b083343339aefa39fd8592734084c0ea7ed",
+      "bytes": 184317
+    },
+    {
+      "path": "按版本/06_jubeat_copious_APPEND.md",
+      "sha256": "da6fe92c1300c4755e6369cb07c7d11ba3d02444390346613f3e0d66a8ec78c9",
+      "bytes": 99726
+    },
+    {
+      "path": "按版本/07_jubeat_saucer.md",
+      "sha256": "71129611f29cd02612e79f977ebe88c59e1710b2da8542272c21f639895cbf15",
+      "bytes": 878595
+    },
+    {
+      "path": "按版本/08_jubeat_saucer_fulfill.md",
+      "sha256": "dc46003cdec614c939857a8ca94b247278fc99de8640bbc2c2a677e9a0b11f69",
+      "bytes": 371068
+    },
+    {
+      "path": "按版本/09_jubeat_prop.md",
+      "sha256": "719b46cd4d4a4d6bca7dbdb5c5fc4efb06a271ec901d27ec78e8ec3251a32bf2",
+      "bytes": 430804
+    },
+    {
+      "path": "按版本/10_jubeat_Qubell.md",
+      "sha256": "09ed1dafbc3d6b17d7efc5fe4bb4fe9fb90bcdf316300aa50fe3a3fc693c3793",
+      "bytes": 486428
+    },
+    {
+      "path": "按版本/11_jubeat_clan.md",
+      "sha256": "30ee75bfd9282486b8cd09601f46b4fb5d3854ebe9011e4611a67f50db687203",
+      "bytes": 478148
+    },
+    {
+      "path": "按版本/12_jubeat_festo.md",
+      "sha256": "52521dbdd1dab57b6a5d3f99a27e0bed36e8c275ba474cea05461dc8f09102a8",
+      "bytes": 665444
+    },
+    {
+      "path": "按版本/13_jubeat_Ave.md",
+      "sha256": "20d4f8436046a444801bbcb3bc1003804062dc654198e7e4cacb9d178d3aa4e9",
+      "bytes": 196077
+    },
+    {
+      "path": "按版本/14_jubeat_beyond_the_Ave.md",
+      "sha256": "badba372aa171bd2d9b082ff0d66f146a8e4f2ca28d7ccd22b0b79986ed12beb",
+      "bytes": 395956
+    },
+    {
+      "path": "按版本/17_音乐魔方.md",
+      "sha256": "ded25a5c274b65267c0c484148fb21c3ecac0d369e1940bfe1f6c45fe6491721",
+      "bytes": 225626
+    },
+    {
+      "path": "阅读说明.md",
+      "sha256": "48b354b560c87868255bdb710bd0eabf19430d5f0a8a1c5043bacc77f57c00b6",
+      "bytes": 1500
+    }
+  ]
+}
